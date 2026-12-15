@@ -3,7 +3,7 @@ import { Contact } from './Contact'
 import { SECTION_WIDTH, SectionContainer } from './SectionContainer'
 
 export function Hero() {
-  const media = site.heroMedia
+  const heroMedia = site.heroMedia
 
   return (
     <section
@@ -30,12 +30,12 @@ export function Hero() {
             <Contact />
           </div>
 
-          {media ? (
+          {heroMedia ? (
             <figure className="row-start-2 mx-auto shrink-0 lg:col-start-2 lg:row-span-4 lg:row-start-1 lg:mx-0 lg:self-center">
               <img
-                src={media.src}
-                alt={media.alt}
-                className="size-40 rounded-full border-2 border-accent/35 bg-surface-solid object-cover object-top shadow-md shadow-black/10 sm:size-48 lg:size-60 dark:shadow-black/25"
+                src={heroMedia.src}
+                alt={heroMedia.alt}
+                className="size-40 rounded-full border-2 border-accent/35 bg-surface-solid object-cover sm:size-48 lg:size-60"
                 loading="eager"
                 decoding="async"
               />

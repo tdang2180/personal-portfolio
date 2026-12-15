@@ -64,7 +64,7 @@ export const site: SiteConfig = {
   /** Short intro under the hero headline */
   intro:
     "",
-  heroMedia: { src: '/headshot.PNG', alt: 'Portrait of Thanh Dang' },
+  heroMedia: { src: '/headshot.jpg', alt: 'Portrait of Thanh Dang' },
   about: [
     `I recently graduated from Cal Poly Pomona with a Bachelor of Science in Computer Science. Interested in applied ML/AI engineering`,
   ],
