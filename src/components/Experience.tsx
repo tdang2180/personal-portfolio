@@ -4,7 +4,7 @@ import { SECTION_WIDTH, SectionContainer } from './SectionContainer'
 import { WebsiteIcon } from './SocialIcons'
 
 const companyIconLinkClass =
-  'inline-flex size-16 shrink-0 items-center justify-center overflow-hidden rounded-full border-2 border-accent/35 bg-white text-accent transition hover:border-accent/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:size-23 sm:border-5'
+  '-mt-7 size-23 sm:mt-0 shrink-0 overflow-hidden rounded-full border-2 border-card-border bg-card text-accent transition hover:border-card-border-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent'
 
 function CompanySiteLink({ link }: { link: NonNullable<ExperienceEntry['link']> }) {
   const [imgFailed, setImgFailed] = useState(false)
@@ -22,7 +22,7 @@ function CompanySiteLink({ link }: { link: NonNullable<ExperienceEntry['link']> 
         <img
           src={link.iconSrc}
           alt=""
-          className="size-full object-contain p-1"
+          className="size-full object-contain p-2"
           loading="lazy"
           decoding="async"
           onError={() => setImgFailed(true)}
@@ -55,7 +55,7 @@ export function Experience() {
           >
             <div className="flex flex-col gap-1 sm:flex-row sm:flex-wrap sm:items-baseline sm:justify-between sm:gap-x-4">
               <h3 className="text-lg font-semibold tracking-tight text-foreground">{job.role}</h3>
-              <p className="text-sm tabular-nums text-subtle">{job.period}</p>
+              <p className="text-m tabular-nums">{job.period}</p>
             </div>
 
             <div className="mt-1 flex flex-wrap items-start justify-between gap-x-4 gap-y-2">
