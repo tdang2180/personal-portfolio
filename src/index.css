@@ -1,56 +1,56 @@
 @import 'tailwindcss';
 
-/* Dark: deep blue-black + sky accents. Light: white + darker blue accents */
+/* Dark: neutral black + white (Reddit-like). Light: light grey page + white cards (Google Docs-like). Accents are grey. */
 :root {
-  --background: #020617;
-  --foreground: #f8fafc;
-  --muted: #94a3b8;
-  --subtle: #64748b;
-  --subtle-deep: #475569;
-  --border: rgb(51 65 85 / 0.65);
-  --border-strong: #334155;
-  --card: rgb(15 23 42 / 0.45);
-  --card-border: rgb(30 41 59 / 0.95);
-  --card-border-hover: rgb(51 65 85 / 0.9);
-  --accent: #38bdf8;
-  --accent-hover: #7dd3fc;
-  --accent-link-hover: #bae6fd;
-  --accent-foreground: #020617;
-  --surface: rgb(24 24 27 / 0.45);
-  --surface-solid: #0f172a;
-  --surface-hover: rgb(30 41 59 / 0.85);
-  --elevated-border: #3f3f46;
-  --code-bg: #1e293b;
-  --code-text: #e2e8f0;
-  --header-bg: rgb(2 6 23 / 0.85);
-  --timeline-ring: #020617;
-  --marker: #475569;
+  --background: #0b0b0b;
+  --foreground: #fafafa;
+  --muted: #a3a3a3;
+  --subtle: #737373;
+  --subtle-deep: #525252;
+  --border: rgb(64 64 64 / 0.65);
+  --border-strong: #3a3a3a;
+  --card: #141414;
+  --card-border: #2a2a2a;
+  --card-border-hover: #454545;
+  --accent: #d4d4d4;
+  --accent-hover: #ffffff;
+  --accent-link-hover: #ffffff;
+  --accent-foreground: #0b0b0b;
+  --surface: rgb(255 255 255 / 0.05);
+  --surface-solid: #171717;
+  --surface-hover: #262626;
+  --elevated-border: #404040;
+  --code-bg: #1a1a1a;
+  --code-text: #e5e5e5;
+  --header-bg: rgb(11 11 11 / 0.85);
+  --timeline-ring: #0b0b0b;
+  --marker: #525252;
 }
 
 [data-theme='light'] {
-  --background: #ffffff;
-  --foreground: #0f172a;
-  --muted: #334155;
-  --subtle: #475569;
-  --subtle-deep: #64748b;
-  --border: rgb(203 213 225 / 0.95);
-  --border-strong: #94a3b8;
+  --background: #f1f3f4;
+  --foreground: #202124;
+  --muted: #5f6368;
+  --subtle: #70757a;
+  --subtle-deep: #80868b;
+  --border: #dadce0;
+  --border-strong: #bdc1c6;
   --card: #ffffff;
-  --card-border: #cbd5e1;
-  --card-border-hover: #60a5fa;
-  --accent: #1d4ed8;
-  --accent-hover: #1e40af;
-  --accent-link-hover: #1e3a8a;
+  --card-border: #dadce0;
+  --card-border-hover: #9aa0a6;
+  --accent: #5f6368;
+  --accent-hover: #202124;
+  --accent-link-hover: #000000;
   --accent-foreground: #ffffff;
-  --surface: rgb(255 255 255 / 0.96);
+  --surface: #f1f3f4;
   --surface-solid: #ffffff;
-  --surface-hover: #f1f5f9;
-  --elevated-border: #cbd5e1;
-  --code-bg: #eff6ff;
-  --code-text: #1e3a8a;
-  --header-bg: rgb(255 255 255 / 0.92);
-  --timeline-ring: #ffffff;
-  --marker: #64748b;
+  --surface-hover: #e8eaed;
+  --elevated-border: #dadce0;
+  --code-bg: #e8eaed;
+  --code-text: #202124;
+  --header-bg: rgb(241 243 244 / 0.92);
+  --timeline-ring: #f1f3f4;
+  --marker: #9aa0a6;
 }
 
 @theme {
