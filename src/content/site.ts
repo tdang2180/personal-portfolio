@@ -137,10 +137,21 @@ export const site: SiteConfig = {
       title: 'Mobility Scooter Web App',
       description:
         `The Mobility Scooter Web App (MSWA) is an open-source clinical web app funded by the National Science Foundation (NSF). It allows clinicians 
-        and researchers to collaborate in managing and analyzing videos of patients operating mobility scooters. `,
+        and researchers to collaborate on managing and analyzing videos of patients operating mobility scooters. `,
       tags: ['TypeScript', 'React', 'NestJS', 'Redis', 'PostgreSQL', 'Python', 'Ray', 'Kafka', 'YOLO', 'WhisperX', 'PyTorch','Google Gemma', 'Docker'],
       repoUrl: 'https://github.com/Mobility-Scooter-Project/mobility-scooter-web-app/tree/develop',
       images: [{ src: '/mswa.jpg', alt: 'Mobility Scooter Web App'},],
+    },
+    {
+      title: 'GymRAG',
+      description:
+        `GymRAG is a RAG chatbot (AI assistant) that answers questions with cited sources from gyms’ official websites: 
+        LA Fitness, Planet Fitness and 24hr Fitness. Context retrieval accuracy was evaluated across vector search, BM25 keyword search 
+        and combined hybrid search.`,
+      tags: ['TypeScript', 'Tailwind CSS', 'React', 'Python', 'FastAPI', 'Google Gemini', 'RAG', 'Docker', 'Google Cloud Run', 'Vercel'],
+      repoUrl: 'https://github.com/tdang2180/GymRAG',
+      images: [{ src: '/gymrag.png', alt: 'GymRAG'},],
+      liveUrl: 'https://gym-rag-theta.vercel.app/',
     },
     {
       title: 'Trailtalk',
@@ -161,13 +172,14 @@ export const site: SiteConfig = {
       images: [{ src: '/carboncloset.png', alt: 'Carbon Closet'},],
     },
     {
-      title: 'Recyclable or Not Bot',
+      title: 'Recyclable or Not',
       description:
         `Recyclable or Not Bot is a computer vision web app that classifies recyclable and non-recyclable items using Ultralytics YOLO object detection model. 
         Its purpose is to promote eco-friendly waste disposal. Awarded best sustainability track at UC Riverside Hackathon (Rosehack) 2025.`,
       tags: ['JavaScript', 'CSS', 'React', 'Python', 'Flask', 'OpenCV', 'YOLO'],
       repoUrl: 'https://github.com/joshmre/computer-vision-webapp',
       videoUrl: 'https://www.youtube.com/watch?v=oJyRTPOPXxo',
+      liveUrl: 'https://devpost.com/software/recyclable-or-not',
     },
     {
       title: 'Icebreak',
@@ -203,7 +215,7 @@ export const site: SiteConfig = {
     { label: 'GitHub', href: 'https://github.com/tdang2180', icon: 'github' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/thanhdang1/', icon: 'linkedin' },
     { label: 'Email', href: 'mailto:tdang2180@gmail.com', icon: 'email' },
-    { label: 'Resume', href: '/Dang_Thanh_Resume.pdf', icon: 'resume' },
+    { label: 'Resume', href: '/Thanh_Dang_Resume.pdf', icon: 'resume' },
   ],
   location: 'Los Angeles, CA',
 }
