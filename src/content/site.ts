@@ -150,7 +150,7 @@ export const site: SiteConfig = {
         and combined hybrid search.`,
       tags: ['TypeScript', 'Tailwind CSS', 'React', 'Python', 'FastAPI', 'Google Gemini', 'RAG', 'Docker', 'Google Cloud Run', 'Vercel'],
       repoUrl: 'https://github.com/tdang2180/GymRAG',
-      images: [{ src: '/gymrag.png', alt: 'GymRAG'},],
+      images: [{src: '/gymragsysdesign.png', alt: 'GymRAG System Design'},{ src: '/gymrag.png', alt: 'GymRAG'},],
       liveUrl: 'https://gym-rag-theta.vercel.app/',
     },
     {
