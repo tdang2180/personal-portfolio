@@ -174,7 +174,7 @@ export const site: SiteConfig = {
     {
       title: 'Recyclable or Not',
       description:
-        `Recyclable or Not Bot is a computer vision web app that classifies recyclable and non-recyclable items using Ultralytics YOLO object detection model. 
+        `Recyclable or Not is a computer vision web app that classifies recyclable and non-recyclable items using Ultralytics YOLO object detection model. 
         Its purpose is to promote eco-friendly waste disposal. Awarded best sustainability track at UC Riverside Hackathon (Rosehack) 2025.`,
       tags: ['JavaScript', 'CSS', 'React', 'Python', 'Flask', 'OpenCV', 'YOLO'],
       repoUrl: 'https://github.com/joshmre/computer-vision-webapp',
